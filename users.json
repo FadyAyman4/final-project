@@ -1,0 +1,22 @@
+[
+    {
+        "name": "fatma",
+        "phone": "01123456789",
+        "email": "fa@gmail.com",
+        "gender": "Female",
+        "governorate": "qena",
+        "password": "12345",
+        "age": "21",
+        "national_id": "30309142701508"
+    },
+    {
+        "name": "fady",
+        "phone": "01200773543",
+        "email": "fodowisa@gmail.com",
+        "gender": "Male",
+        "governorate": "Cairo",
+        "password": "123",
+        "age": "22",
+        "national_id": "12345671234567"
+    }
+]
